@@ -1,2 +1,1 @@
 [![Kryn X on VCVault](https://img.shields.io/badge/VCVault-krynx-E5B94C?style=for-the-badge&logoColor=000)](https://vcvault.cc/krynx)
-<a href="https://vcvault.cc/krynx" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:999px;background:#0D0E12;border:1px solid #E5B94C;color:#F5DF99;font-family:sans-serif;font-weight:700;font-size:13px;text-decoration:none;">✦ Kryn X · vcvault.cc/krynx</a>
