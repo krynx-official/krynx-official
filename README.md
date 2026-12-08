@@ -1,1 +1,1 @@
-# card
+[![Kryn X on VCVault](https://img.shields.io/badge/VCVault-krynx-E5B94C?style=for-the-badge&logoColor=000)](https://vcvault.cc/krynx)
